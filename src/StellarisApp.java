@@ -9,9 +9,9 @@ public class StellarisApp {
         Random azar = new Random();
         boolean simulacionActiva = true;
 
-        System.out.println("");
+        System.out.println("\n");
         System.out.println("   AGENCIA ESPACIAL STELLARIS - version 1");
-        System.out.println("");
+        System.out.println("\n");
 
         //Parte de configuracion
         System.out.print("\nIngrese el nombre de su nave: ");
@@ -110,15 +110,15 @@ public class StellarisApp {
         // El reporte final
         System.out.println("\n\n");
         System.out.println("        REPORTE FINAL DE MISIÓN");
-        System.out.println("");
+        System.out.println("\n");
         System.out.println("NAVE: " + miNave.nombre);
         System.out.println("DESTINO: " + mision.getDestino());
         System.out.println("RESULTADO: " + mision.getReporte());
-        System.out.println("");
+        System.out.println("\n");
         System.out.println("TELEMETRIA FINAL:");
         System.out.println("> Combustible: " + mision.getCombustible() + "%");
         System.out.println("> Velocidad: " + mision.getVelocidad() + " km/h");
-        System.out.println("");
+        System.out.println("\n");
 
     }
 }

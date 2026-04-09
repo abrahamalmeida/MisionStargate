@@ -79,7 +79,7 @@ class Mision {
     public void actualizar() {
         estadoActual.ejecutarAccion(this);
     }
-9
+
     public void despegar() {
         this.velocidad = 27500 + rnd.nextInt(1500);
     }
